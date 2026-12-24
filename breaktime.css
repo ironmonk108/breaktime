@@ -59,8 +59,18 @@
 .breaktime-marker {
     position: absolute;
     font-size: 20px;
-    top: 2px;
+    top: 45%;
     right: 12px;
+    transform: translateY(-50%);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 24px;
+    height: 24px;
+
+    line-height: 1;
     color: #FFFFFF;
     text-shadow: 1px 0 0 #000, 0 -1px 0 #000, 0 1px 0 #000, -1px 0 0 #000;
 }
